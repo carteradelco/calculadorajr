@@ -1,0 +1,9 @@
+{
+  "name": "Consulta de Precios y Existencias | JR",
+  "short_name": "Consulta JR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#cc0000",
+  "orientation": "portrait"
+}
