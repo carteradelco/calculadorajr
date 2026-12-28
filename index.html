@@ -9,6 +9,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Consulta JR">
   <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <style>
     html, body {
       margin: 0;
@@ -28,9 +30,14 @@
 </head>
 <body>
   <iframe
-    src="https://script.google.com/a/macros/delcojr.com/s/AKfycbz_WuJrYvVMBpZtdXngzutLLF30QApx-eDF5AA8E5i8L4N-hbcmpJHmdrTQ2f4Uv8k-/exec"
+    src="https://script.google.com/a/macros/delcojr.com/s/AKfycbyK3J4MliK03rYUcKTgDivqiW4ZhYe0_acyUSAMdSlTUbDH5hr-oqbC2Swg5qyFHUQi/exec"
     allow="clipboard-read; clipboard-write"
     loading="eager">
   </iframe>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+    }
+  </script>
 </body>
 </html>
